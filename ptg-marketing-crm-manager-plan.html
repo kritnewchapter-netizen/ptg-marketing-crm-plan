@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Marketing & CRM Manager Plan — PTG Energy EV Growth</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+/* ===== PTG CI PALETTE ===== */
+:root {
+  --ptg-red:      #E31E24;
+  --ptg-red-dark: #B21519;
+  --ptg-red-light:#FDE8E8;
+  --ptg-navy:     #1A2151;
+  --ptg-navy-mid: #253070;
+  --ptg-navy-light:#EEF0F8;
+  --ptg-green:    #2DBE6C;  /* EV / sustainability accent */
+  --ptg-green-lt: #E3F9ED;
+  --ptg-gold:     #F5A623;  /* Max Card premium accent */
+  --ptg-gold-lt:  #FEF6E4;
+  --white:        #FFFFFF;
+  --off-white:    #F7F8FC;
+  --text:         #1A2151;
+  --muted:        #6B7499;
+  --border:       #E2E6F0;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  font-family:'Prompt','Noto Sans Thai',sans-serif;
+  background:var(--off-white);
+  color:var(--text);
+  line-height:1.65;
+  font-weight:400;
+}
+
+/* ===== HERO ===== */
+.hero{
+  background:linear-gradient(135deg, var(--ptg-navy) 0%, var(--ptg-navy-mid) 45%, var(--ptg-red-dark) 100%);
+  color:#fff;
+  padding:64px 40px 72px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 15% 50%, rgba(227,30,36,.25) 0%, transparent 55%),
+             radial-gradient(ellipse at 85% 20%, rgba(45,190,108,.12) 0%, transparent 50%);
+}
+.hero::after{
+  content:'';position:absolute;bottom:-2px;left:0;right:0;height:56px;
+  background:var(--off-white);
+  clip-path:ellipse(58% 100% at 50% 100%);
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:100px;padding:5px 18px;
+  font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;
+  color:rgba(255,255,255,.9);margin-bottom:22px;position:relative;
+}
+.hero h1{
+  font-size:clamp(24px,4vw,42px);font-weight:900;
+  margin-bottom:8px;position:relative;line-height:1.2;
+}
+.hero h1 em{color:var(--ptg-gold);font-style:normal}
+.hero-sub{
+  font-size:clamp(14px,2vw,17px);color:rgba(255,255,255,.75);
+  max-width:620px;margin:0 auto 30px;position:relative;font-weight:300;
+}
+.hero-stats{
+  display:flex;gap:14px;justify-content:center;flex-wrap:wrap;
+  position:relative;margin-bottom:36px;
+}
+.stat-box{
+  background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.2);
+  border-radius:14px;padding:14px 20px;text-align:center;min-width:110px;
+}
+.stat-box .v{font-size:22px;font-weight:800;color:#fff}
+.stat-box .l{font-size:10px;color:rgba(255,255,255,.65);text-transform:uppercase;letter-spacing:1px;font-weight:400}
+.hero-tags{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;position:relative}
+.hero-tag{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);
+  border-radius:100px;padding:5px 14px;font-size:12px;font-weight:500;
+}
+
+/* ===== NAV ===== */
+.nav{
+  background:#fff;border-bottom:3px solid var(--ptg-red);
+  position:sticky;top:0;z-index:100;
+  box-shadow:0 2px 16px rgba(26,33,81,.08);
+}
+.nav-inner{
+  max-width:1120px;margin:0 auto;
+  display:flex;gap:0;overflow-x:auto;padding:0 20px;
+  -webkit-overflow-scrolling:touch;
+}
+.nav a{
+  padding:14px 16px;font-size:12.5px;font-weight:600;
+  white-space:nowrap;color:var(--muted);
+  border-bottom:3px solid transparent;margin-bottom:-3px;
+  transition:all .2s;text-decoration:none;
+}
+.nav a:hover,.nav a.active{color:var(--ptg-red);border-bottom-color:var(--ptg-red)}
+
+/* ===== LAYOUT ===== */
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:52px 0}
+section:nth-child(even){background:#fff}
+
+/* ===== SECTION HEADER ===== */
+.s-label{
+  display:inline-block;font-size:10px;font-weight:700;
+  letter-spacing:2.5px;text-transform:uppercase;
+  background:var(--ptg-red-light);color:var(--ptg-red);
+  padding:4px 12px;border-radius:100px;margin-bottom:10px;
+}
+.s-title{font-size:clamp(20px,2.8vw,28px);font-weight:800;color:var(--ptg-navy);line-height:1.25}
+.s-desc{color:var(--muted);margin-top:8px;font-size:14px;font-weight:300}
+
+/* ===== GRIDS ===== */
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+
+/* ===== CARD ===== */
+.card{
+  background:#fff;border:1px solid var(--border);border-radius:18px;
+  padding:24px;transition:box-shadow .2s,border-color .2s;
+}
+.card:hover{box-shadow:0 6px 24px rgba(26,33,81,.1);border-color:#cdd2e8}
+.card h3{font-size:16px;font-weight:700;color:var(--ptg-navy);margin-bottom:8px}
+.card p{font-size:13px;color:var(--muted);font-weight:300;line-height:1.7}
+
+/* icon bubble */
+.icon-b{
+  width:46px;height:46px;border-radius:13px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:14px;
+}
+
+/* ===== PILLAR CARDS (big) ===== */
+.pillar{
+  border-radius:20px;padding:28px;color:#fff;
+  position:relative;overflow:hidden;
+}
+.pillar::before{
+  content:'';position:absolute;top:-40px;right:-40px;
+  width:160px;height:160px;border-radius:50%;
+  background:rgba(255,255,255,.08);
+}
+.pillar::after{
+  content:'';position:absolute;bottom:-20px;left:-20px;
+  width:90px;height:90px;border-radius:50%;
+  background:rgba(255,255,255,.05);
+}
+.pillar.red{background:linear-gradient(135deg,var(--ptg-red-dark),var(--ptg-red))}
+.pillar.navy{background:linear-gradient(135deg,var(--ptg-navy),var(--ptg-navy-mid))}
+.pillar.green{background:linear-gradient(135deg,#1a9c55,var(--ptg-green))}
+.pillar.gold{background:linear-gradient(135deg,#c8870d,var(--ptg-gold))}
+.pillar.dark{background:linear-gradient(135deg,#0e1635,var(--ptg-navy))}
+.pillar-num{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;opacity:.7;margin-bottom:8px}
+.pillar h3{font-size:18px;font-weight:800;margin-bottom:6px}
+.pillar p{font-size:12.5px;opacity:.85;font-weight:300;line-height:1.7}
+
+/* ===== HOW-TO STEPS ===== */
+.how-list{display:flex;flex-direction:column;gap:0}
+.how-step{display:flex;gap:0;position:relative}
+.how-step:not(:last-child) .step-line{
+  position:absolute;left:19px;top:40px;bottom:0;
+  width:2px;background:linear-gradient(180deg,var(--ptg-red),var(--ptg-navy));
+  opacity:.2;
+}
+.step-num{
+  width:40px;height:40px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(135deg,var(--ptg-red-dark),var(--ptg-red));
+  color:#fff;font-weight:800;font-size:14px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 12px rgba(227,30,36,.3);
+  margin-right:16px;margin-top:2px;position:relative;z-index:1;
+}
+.step-body{padding-bottom:28px}
+.step-body h4{font-size:15px;font-weight:700;color:var(--ptg-navy);margin-bottom:4px}
+.step-body p{font-size:13px;color:var(--muted);font-weight:300}
+
+/* ===== BAR CHART ===== */
+.bar-row{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.bar-lbl{width:180px;font-size:13px;flex-shrink:0;font-weight:500;color:var(--ptg-navy)}
+.bar-track{flex:1;height:9px;background:var(--border);border-radius:100px;overflow:hidden}
+.bar-fill{height:100%;border-radius:100px}
+.bar-pct{width:38px;font-size:12px;font-weight:700;color:var(--muted);text-align:right}
+
+/* ===== KPI TABLE ===== */
+.kpi-tbl{width:100%;border-collapse:collapse;font-size:13.5px}
+.kpi-tbl th{
+  background:linear-gradient(90deg,var(--ptg-navy),var(--ptg-navy-mid));
+  color:#fff;padding:11px 15px;text-align:left;
+  font-size:11px;text-transform:uppercase;letter-spacing:1px;font-weight:600;
+}
+.kpi-tbl th:first-child{border-radius:10px 0 0 0}
+.kpi-tbl th:last-child{border-radius:0 10px 0 0}
+.kpi-tbl td{padding:11px 15px;border-bottom:1px solid var(--border);vertical-align:middle}
+.kpi-tbl tr:last-child td{border-bottom:none}
+.kpi-tbl tr:hover td{background:var(--ptg-navy-light)}
+
+/* badge */
+.badge{display:inline-block;padding:3px 10px;border-radius:100px;font-size:11px;font-weight:700}
+.b-red{background:var(--ptg-red-light);color:var(--ptg-red)}
+.b-green{background:var(--ptg-green-lt);color:#178747}
+.b-gold{background:var(--ptg-gold-lt);color:#a87000}
+.b-navy{background:var(--ptg-navy-light);color:var(--ptg-navy)}
+
+/* ===== TIMELINE ===== */
+.timeline{padding-left:32px;position:relative}
+.timeline::before{
+  content:'';position:absolute;left:8px;top:0;bottom:0;width:2px;
+  background:linear-gradient(180deg,var(--ptg-red),var(--ptg-navy));
+  opacity:.25;
+}
+.tl-item{position:relative;margin-bottom:26px}
+.tl-item::before{
+  content:'';position:absolute;left:-27px;top:5px;
+  width:14px;height:14px;border-radius:50%;
+  background:linear-gradient(135deg,var(--ptg-red),var(--ptg-red-dark));
+  border:3px solid #fff;box-shadow:0 0 0 2px var(--ptg-red),0 2px 8px rgba(227,30,36,.3);
+}
+.tl-qtr{
+  font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  background:var(--ptg-red-light);color:var(--ptg-red);
+  display:inline-block;padding:2px 10px;border-radius:100px;margin-bottom:5px;
+}
+.tl-item h4{font-size:15px;font-weight:700;color:var(--ptg-navy);margin-bottom:3px}
+.tl-item p{font-size:13px;color:var(--muted);font-weight:300}
+
+/* ===== COLLAB CARD ===== */
+.collab{
+  background:linear-gradient(135deg,var(--ptg-navy),var(--ptg-navy-mid));
+  color:#fff;border-radius:20px;padding:28px;
+}
+.collab h4{font-size:15px;font-weight:700;margin-bottom:8px}
+.collab p{font-size:12.5px;opacity:.8;font-weight:300;line-height:1.7}
+.collab-tag{
+  display:inline-block;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:100px;padding:3px 12px;font-size:11px;
+  font-weight:600;margin:3px;
+}
+
+/* ===== CRM ECOSYSTEM ===== */
+.eco-center{
+  background:linear-gradient(135deg,var(--ptg-red-dark),var(--ptg-red));
+  color:#fff;border-radius:20px;padding:24px;text-align:center;
+}
+.eco-spoke{
+  background:#fff;border:2px solid var(--border);border-radius:16px;
+  padding:16px;text-align:center;
+}
+.eco-spoke h5{font-size:13px;font-weight:700;color:var(--ptg-navy);margin-bottom:4px}
+.eco-spoke p{font-size:11.5px;color:var(--muted);font-weight:300}
+.eco-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:12px;margin-top:20px;
+}
+
+/* ===== SUCCESS BANNER ===== */
+.success-banner{
+  background:linear-gradient(135deg,var(--ptg-navy) 0%,var(--ptg-navy-mid) 50%,var(--ptg-red-dark) 100%);
+  border-radius:22px;padding:36px;color:#fff;
+}
+.success-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:24px;
+}
+.success-item{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:16px;padding:20px;
+}
+.success-item .si{font-size:28px;margin-bottom:8px}
+.success-item h5{font-size:14px;font-weight:700;margin-bottom:5px}
+.success-item p{font-size:12px;opacity:.75;font-weight:300;line-height:1.6}
+
+/* ===== DIVIDER ===== */
+.divider{height:1px;background:var(--border);margin:28px 0}
+
+/* ===== TAGS ===== */
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{
+  background:var(--ptg-navy-light);border:1px solid #cdd2e8;
+  border-radius:100px;padding:4px 12px;font-size:12px;color:var(--ptg-navy);
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:linear-gradient(135deg,var(--ptg-navy) 0%,var(--ptg-red-dark) 100%);
+  color:rgba(255,255,255,.7);text-align:center;
+  padding:30px 24px;font-size:12px;font-weight:300;
+}
+footer strong{color:#fff;font-weight:700}
+
+@media(max-width:600px){
+  .hero{padding:44px 20px 60px}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <div class="hero-eyebrow">
+    <span>⚡</span> EV Growth Division · Marketing & CRM Manager
+  </div>
+  <h1>PTG Energy<br/><em>Marketing & CRM Manager Plan</em></h1>
+  <p class="hero-sub">แผนกลยุทธ์ครบวงจรสำหรับตำแหน่ง Marketing & CRM Manager<br/>ขับเคลื่อน EV Station · Retail · F&B ภายใต้ Max World Ecosystem</p>
+  <div class="hero-stats">
+    <div class="stat-box"><div class="v">25M+</div><div class="l">PT Max Card Members</div></div>
+    <div class="stat-box"><div class="v">10,000+</div><div class="l">PT Stations</div></div>
+    <div class="stat-box"><div class="v">190+</div><div class="l">EV Charging Stations</div></div>
+    <div class="stat-box"><div class="v">21.9%</div><div class="l">Oil Market Share</div></div>
+    <div class="stat-box"><div class="v">2030</div><div class="l">Carbon Neutral Target</div></div>
+  </div>
+  <div class="hero-tags">
+    <span class="hero-tag">Strategic Leadership</span>
+    <span class="hero-tag">Market Growth & Sales</span>
+    <span class="hero-tag">Ecosystem & Partnership</span>
+    <span class="hero-tag">CRM & Loyalty</span>
+    <span class="hero-tag">People & Performance</span>
+  </div>
+</div>
+
+<!-- ===== NAV ===== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#pillars" class="active">5 Pillars</a>
+    <a href="#strategy">กลยุทธ์หลัก</a>
+    <a href="#ev-growth">EV Growth</a>
+    <a href="#crm">CRM & Loyalty</a>
+    <a href="#partnership">Partnership</a>
+    <a href="#kpi">KPIs</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#people">Team & People</a>
+  </div>
+</nav>
+
+<!-- ===== 5 PILLARS ===== -->
+<section id="pillars">
+<div class="wrap">
+  <div style="margin-bottom:32px">
+    <div class="s-label">01 — Overview</div>
+    <div class="s-title">5 Pillars of Responsibility</div>
+    <div class="s-desc">โจทย์งานแบ่งเป็น 5 เสาหลัก ครอบคลุมตั้งแต่วางกลยุทธ์องค์กร ไปจนถึงการบริหารทีมและ KPIs</div>
+  </div>
+  <div class="g2" style="margin-bottom:16px">
+    <div class="pillar red">
+      <div class="step-line"></div>
+      <div class="pillar-num">Pillar 01</div>
+      <h3>⚙️ Strategic Leadership & Planning</h3>
+      <p>กำหนด Strategic Objectives และ Business Strategy ของหน่วยงาน EV Growth ให้สอดคล้องกับ Max World Vision และจัดทำ Annual Budget เพื่อ ROI สูงสุด</p>
+    </div>
+    <div class="pillar navy">
+      <div class="pillar-num">Pillar 02</div>
+      <h3>🚀 Market Growth & Sales Driving</h3>
+      <p>ขยายฐานผู้ใช้ EV Card และออกแบบ Performance Marketing กระตุ้น Revenue Growth ผ่านสถานีชาร์จไฟฟ้า EleX by EGAT PT</p>
+    </div>
+    <div class="pillar green">
+      <div class="pillar-num">Pillar 03</div>
+      <h3>🤝 Ecosystem & Partnership Management</h3>
+      <p>บริหาร Co-Branding กับ EleX by EGAT และพันธมิตรเชิงกลยุทธ์ สร้าง Brand Positioning ในฐานะ EV Ecosystem Leader</p>
+    </div>
+    <div class="pillar gold">
+      <div class="pillar-num">Pillar 04</div>
+      <h3>💳 Customer Retention & Premium Membership</h3>
+      <p>บริหาร Premium Member Active ด้วย CRM + Loyalty Program เพิ่ม LTV และใช้ Data Analytics ทำ Personalized Marketing</p>
+    </div>
+  </div>
+  <div class="pillar dark" style="border-radius:20px;padding:28px;color:#fff">
+    <div class="pillar-num">Pillar 05</div>
+    <h3>👥 People & Performance Management</h3>
+    <p>กำกับดูแลการปฏิบัติงาน Coaching & พัฒนาทีม กำหนด KPIs ที่ท้าทายและติดตามผลอย่างเป็นระบบ เพื่อให้ทีมทำงานได้อย่างมีประสิทธิภาพสูงสุด</p>
+  </div>
+</div>
+</section>
+
+<!-- ===== STRATEGY ===== -->
+<section id="strategy">
+<div class="wrap">
+  <div style="margin-bottom:32px">
+    <div class="s-label">02 — Strategic Framework</div>
+    <div class="s-title">กลยุทธ์หลักและวิธีดำเนินการ</div>
+    <div class="s-desc">วิธีการขับเคลื่อนแต่ละ Pillar ให้เกิดผลจริงในบริบท PTG Energy</div>
+  </div>
+
+  <div class="g2">
+    <div>
+      <h3 style="font-size:17px;font-weight:800;color:var(--ptg-navy);margin-bottom:20px">📋 Strategic Planning Process</h3>
+      <div class="how-list">
+        <div class="how-step">
+          <div class="step-line"></div>
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h4>Situational Analysis (SWOT + Market)</h4>
+            <p>วิเคราะห์ตลาด EV ไทย, ตำแหน่งของ PTG vs คู่แข่ง (PTT EV, EA Anywhere, EGAT EleX) และ Trend การเติบโตของ BEV/PHEV</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-line"></div>
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h4>กำหนด Strategic Objectives ประจำปี</h4>
+            <p>ตั้ง OKRs ระดับ Division เชื่อมกับ Corporate KPIs: EV Station utilization rate, Max Card EV active members, Revenue per Station</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-line"></div>
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h4>Annual Budget Planning</h4>
+            <p>แบ่งงบตาม Funnel: Awareness (30%), Conversion (40%), Retention (20%), Partnership (10%) พร้อม ROI Tracking รายไตรมาส</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h4>Monthly Review & Adjustment</h4>
+            <p>ประชุม Management Review ทุกเดือน ปรับ Budget Allocation ตาม Performance Data จาก Max Me App & ELEXA Dashboard</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="font-size:17px;font-weight:800;color:var(--ptg-navy);margin-bottom:16px">🎯 Resource Allocation Priority</h3>
+      <div class="card">
+        <div class="bar-row">
+          <div class="bar-lbl">EV User Acquisition</div>
+          <div class="bar-track"><div class="bar-fill" style="width:75%;background:var(--ptg-red)"></div></div>
+          <div class="bar-pct">75%</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-lbl">CRM & Retention</div>
+          <div class="bar-track"><div class="bar-fill" style="width:85%;background:var(--ptg-green)"></div></div>
+          <div class="bar-pct">85%</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-lbl">Partnership Marketing</div>
+          <div class="bar-track"><div class="bar-fill" style="width:65%;background:var(--ptg-navy)"></div></div>
+          <div class="bar-pct">65%</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-lbl">Performance Ads</div>
+          <div class="bar-track"><div class="bar-fill" style="width:70%;background:var(--ptg-gold)"></div></div>
+          <div class="bar-pct">70%</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-lbl">Brand & Awareness</div>
+          <div class="bar-track"><div class="bar-fill" style="width:55%;background:#8b5cf6)"></div></div>
+          <div class="bar-pct">55%</div>
+        </div>
+        <p style="font-size:12px;color:var(--muted);margin-top:12px;font-weight:300">* Priority Score — ปรับตามผล Data จริงทุกไตรมาส</p>
+      </div>
+
+      <div style="margin-top:16px">
+        <h3 style="font-size:17px;font-weight:800;color:var(--ptg-navy);margin-bottom:12px">🌏 Market Context</h3>
+        <div class="card">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:13px">
+            <div><div style="font-weight:700;color:var(--ptg-red);font-size:18px">287%</div><div style="color:var(--muted);font-size:12px">EV Station Growth YoY (2023→2024)</div></div>
+            <div><div style="font-weight:700;color:var(--ptg-green);font-size:18px">712</div><div style="color:var(--muted);font-size:12px">EV Station Target by 2027</div></div>
+            <div><div style="font-weight:700;color:var(--ptg-navy);font-size:18px">190+</div><div style="color:var(--muted);font-size:12px">Active EV Stations (2024)</div></div>
+            <div><div style="font-weight:700;color:var(--ptg-gold);font-size:18px">50%</div><div style="color:var(--muted);font-size:12px">Non-Oil GP Target by 2028</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===== EV GROWTH ===== -->
+<section id="ev-growth">
+<div class="wrap">
+  <div style="margin-bottom:32px">
+    <div class="s-label">03 — Market Growth & Sales</div>
+    <div class="s-title">EV Growth & Performance Marketing</div>
+    <div class="s-desc">ขยายฐาน EV User ผ่าน PT Max Card EV และ Performance Marketing บนทุก Channel</div>
+  </div>
+
+  <div class="g3" style="margin-bottom:28px">
+    <div class="card" style="border-top:4px solid var(--ptg-red)">
+      <div class="icon-b" style="background:var(--ptg-red-light)">🃏</div>
+      <h3>EV Card Acquisition</h3>
+      <p>ขยายฐาน PT Max Card Plus EV สู่ New EV Owners โดยเชื่อม ELEXA App กับ Max Me App — เสนอ Free Trial 30 วัน + 50 บาท/ชาร์จ x2 ต่อเดือน เพื่อสร้าง First-use Habit</p>
+    </div>
+    <div class="card" style="border-top:4px solid var(--ptg-green)">
+      <div class="icon-b" style="background:var(--ptg-green-lt)">⚡</div>
+      <h3>Station Utilization Campaign</h3>
+      <p>ออกแบบ Always-on Campaign กระตุ้น Charging Sessions ต่อ Station: Time-based Promotion (Peak Off-peak), Location-based Push Notification, Gamification บน Max Me App</p>
+    </div>
+    <div class="card" style="border-top:4px solid var(--ptg-gold)">
+      <div class="icon-b" style="background:var(--ptg-gold-lt)">📊</div>
+      <h3>Performance Marketing Framework</h3>
+      <p>Google UAC + Meta Advantage+ เพื่อ Target EV Owners, ติด UTM ทุก Campaign เชื่อมกับ ELEXA Dashboard, A/B Test Creative ทุก 2 สัปดาห์, Optimize ต่อ Cost per Active Charger</p>
+    </div>
+    <div class="card" style="border-top:4px solid var(--ptg-navy)">
+      <div class="icon-b" style="background:var(--ptg-navy-light)">🏪</div>
+      <h3>Station-as-Destination Strategy</h3>
+      <p>เชื่อม EV Charging กับ F&B (พันธุ์ไทย, Subway) และ Retail (Max Mart, Autobacs) สร้าง Dwell Time Campaign — ลูกค้าชาร์จรถ กินกาแฟ ซื้อของได้ในจุดเดียว</p>
+    </div>
+    <div class="card" style="border-top:4px solid #8b5cf6">
+      <div class="icon-b" style="background:#ede9fe">🎯</div>
+      <h3>Audience Segmentation</h3>
+      <p>แบ่ง EV Audience เป็น 3 กลุ่ม: New BEV Buyers, PHEV Upgraders, Corporate Fleet — วาง Personalized Journey แต่ละกลุ่ม ใช้ First-Party Data จาก 25M Max Card Members</p>
+    </div>
+    <div class="card" style="border-top:4px solid #06b6d4">
+      <div class="icon-b" style="background:#e0f9fc">🤳</div>
+      <h3>EV Influencer & Content</h3>
+      <p>สร้าง EV Content Community บน TikTok/YouTube ผ่านกลุ่ม EV Reviewer ไทย, Partner กับ EV Clubs, ใช้ UGC รีวิว Charging Experience ที่ PT GIGA EV Station</p>
+    </div>
+  </div>
+
+  <!-- PT GIGA EV Highlight -->
+  <div style="background:linear-gradient(135deg,var(--ptg-navy),var(--ptg-navy-mid));border-radius:20px;padding:30px;color:#fff">
+    <div style="display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;flex-wrap:wrap">
+      <div>
+        <div style="font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;opacity:.7;margin-bottom:8px">New Format 2025</div>
+        <h3 style="font-size:22px;font-weight:900;margin-bottom:10px">PT GIGA EV — สถานีชาร์จล้วน ไม่มีน้ำมัน</h3>
+        <p style="font-size:13.5px;opacity:.85;font-weight:300;max-width:560px;line-height:1.7">PTG เปิดตัวสถานีแรกในไทยที่เป็น EV-only Station ผสาน EleX by EGAT PT, พันธุ์ไทย, Subway, Autobacs — เป็น Flagship ให้ทำ Experiential Marketing + PR Campaign</p>
+        <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:8px">
+          <span style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:100px;padding:4px 14px;font-size:12px;font-weight:600">📍 Ladprao-Wanghin Flagship</span>
+          <span style="background:rgba(45,190,108,.2);border:1px solid rgba(45,190,108,.3);border-radius:100px;padding:4px 14px;font-size:12px;font-weight:600;color:#7ff5b2">⚡ DC Fast Charge</span>
+          <span style="background:rgba(245,166,35,.15);border:1px solid rgba(245,166,35,.25);border-radius:100px;padding:4px 14px;font-size:12px;font-weight:600;color:#f5c97f">🍵 F&B Integration</span>
+        </div>
+      </div>
+      <div style="text-align:center;min-width:120px">
+        <div style="font-size:48px;font-weight:900;color:var(--ptg-green)">⚡</div>
+        <div style="font-size:12px;opacity:.7;margin-top:4px">Thailand's First<br/>EV-Only Station</div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===== CRM ===== -->
+<section id="crm">
+<div class="wrap">
+  <div style="margin-bottom:32px">
+    <div class="s-label">04 — CRM & Loyalty</div>
+    <div class="s-title">Customer Retention & Premium Membership Strategy</div>
+    <div class="s-desc">ใช้ 25M Max Card Base เป็นจุดแข็ง — เพิ่ม LTV และ Active Rate ผ่าน Data-Driven CRM</div>
+  </div>
+
+  <!-- CRM Ecosystem -->
+  <div class="card" style="margin-bottom:24px">
+    <h3 style="margin-bottom:16px;font-size:17px">🔄 CRM Ecosystem — Max World</h3>
+    <div class="eco-center">
+      <div style="font-size:13px;opacity:.8;font-weight:300;margin-bottom:4px">Hub</div>
+      <div style="font-size:20px;font-weight:800">PT Max Card + Max Me App</div>
+      <div style="font-size:12px;opacity:.75;margin-top:4px">25M Members · Integrated Loyalty · ELEXA EV Integration</div>
+    </div>
+    <div class="eco-grid">
+      <div class="eco-spoke"><h5>⛽ Oil & Fuel</h5><p>50 สตางค์/ลิตร discount + Max Points สะสม</p></div>
+      <div class="eco-spoke"><h5>⚡ EV Charging</h5><p>Max Card Plus EV: 50 บาท/ชาร์จ x2/เดือน</p></div>
+      <div class="eco-spoke"><h5>☕ พันธุ์ไทย</h5><p>50% discount สำหรับ Max Card Plus Members</p></div>
+      <div class="eco-spoke"><h5>🛒 Max Mart</h5><p>1 Point ต่อ 10 บาท + Special Member Price</p></div>
+      <div class="eco-spoke"><h5>🔧 Autobacs</h5><p>Points Earn + Member Exclusive Service Packages</p></div>
+      <div class="eco-spoke"><h5>🏥 Nexx Pharma</h5><p>Health & Wellness Cross-sell Opportunities</p></div>
+    </div>
+  </div>
+
+  <div class="g2">
+    <div>
+      <h3 style="font-size:16px;font-weight:800;color:var(--ptg-navy);margin-bottom:16px">📊 Data Analytics Framework</h3>
+      <div class="how-list">
+        <div class="how-step">
+          <div class="step-line"></div>
+          <div class="step-num" style="background:linear-gradient(135deg,var(--ptg-green),#1a9c55)">1</div>
+          <div class="step-body">
+            <h4>Data Collection Layer</h4>
+            <p>รวบรวม Transaction Data จาก Max Me App, ELEXA App, POS ในสถานี — สร้าง Unified Customer Profile</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-line"></div>
+          <div class="step-num" style="background:linear-gradient(135deg,var(--ptg-green),#1a9c55)">2</div>
+          <div class="step-body">
+            <h4>Segmentation & Scoring</h4>
+            <p>RFM Model (Recency, Frequency, Monetary) แบ่งกลุ่ม EV Members ตาม Charging Behavior, Cross-sell Potential, Churn Risk</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-line"></div>
+          <div class="step-num" style="background:linear-gradient(135deg,var(--ptg-green),#1a9c55)">3</div>
+          <div class="step-body">
+            <h4>Personalized Campaign Execution</h4>
+            <p>ส่ง Targeted Push Notification + Email/Line OA ตาม Segment: ชาร์จน้อยลง → Re-engagement Offer, ชาร์จบ่อย → Premium Upgrade Nudge</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-num" style="background:linear-gradient(135deg,var(--ptg-green),#1a9c55)">4</div>
+          <div class="step-body">
+            <h4>LTV Optimization & Reporting</h4>
+            <p>วัด LTV รายกลุ่ม Segment ต่อเดือน รายงาน Churn Rate, Upgrade Rate, Cross-category Purchase Rate ต่อ Head of Marketing</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="font-size:16px;font-weight:800;color:var(--ptg-navy);margin-bottom:16px">💳 Premium Membership Tiers</h3>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="background:var(--off-white);border:1px solid var(--border);border-radius:14px;padding:16px;border-left:4px solid #6b7280">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+            <strong style="font-size:14px">PT Max Card (Free)</strong>
+            <span class="badge b-navy">25M Members</span>
+          </div>
+          <p style="font-size:12.5px;color:var(--muted);font-weight:300">Points สะสม, เติมน้ำมันลดราคา, Max Mart privileges, เข้าถึง Max Me App</p>
+        </div>
+        <div style="background:var(--ptg-gold-lt);border:2px solid var(--ptg-gold);border-radius:14px;padding:16px">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+            <strong style="font-size:14px;color:var(--ptg-navy)">PT Max Card Plus</strong>
+            <span class="badge b-gold">Premium</span>
+          </div>
+          <p style="font-size:12.5px;color:var(--muted);font-weight:300">ทุก Free benefits + 50% กาแฟ, Max Camp ฟรี, Emergency Fuel Delivery, Max Point Multiplier ×2</p>
+        </div>
+        <div style="background:linear-gradient(135deg,var(--ptg-green-lt),#e8fdf4);border:2px solid var(--ptg-green);border-radius:14px;padding:16px">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+            <strong style="font-size:14px;color:var(--ptg-navy)">Max Card Plus EV</strong>
+            <span class="badge b-green">EV Focus</span>
+          </div>
+          <p style="font-size:12.5px;color:var(--muted);font-weight:300">Max Card Plus ทั้งหมด + 50 บาท/ชาร์จ x2/เดือน, ELEXA Premium Access, Priority Charging Slot</p>
+        </div>
+        <div style="background:linear-gradient(135deg,var(--ptg-navy-light),#dde2f5);border:2px solid var(--ptg-navy);border-radius:14px;padding:16px">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+            <strong style="font-size:14px;color:var(--ptg-navy)">Max Enterprise Connect (MEC)</strong>
+            <span class="badge b-navy">Corporate</span>
+          </div>
+          <p style="font-size:12.5px;color:var(--muted);font-weight:300">Corporate Fleet Solution, Volume Charging Rate, Dedicated Account Manager, Fleet Analytics Dashboard</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===== PARTNERSHIP ===== -->
+<section id="partnership">
+<div class="wrap">
+  <div style="margin-bottom:32px">
+    <div class="s-label">05 — Ecosystem & Partnership</div>
+    <div class="s-title">Co-Branding & Strategic Partnership</div>
+    <div class="s-desc">บริหารความร่วมมือกับพันธมิตรหลักเพื่อขยาย EV Ecosystem และสร้าง Brand Leadership</div>
+  </div>
+
+  <div class="g2" style="margin-bottom:24px">
+    <div class="collab">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px">
+        <span style="font-size:32px">⚡</span>
+        <div>
+          <div style="font-size:10px;opacity:.6;font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:2px">Primary Partner</div>
+          <h4 style="font-size:18px;font-weight:800">EleX by EGAT</h4>
+        </div>
+      </div>
+      <p>Co-Branding หลักในสถานีชาร์จทั่วประเทศ ร่วมออกแบบ Joint Promotion Campaign, แชร์ Charging Data เพื่อ Improve UX, Joint PR สำหรับ PT GIGA EV Station</p>
+      <div style="margin-top:12px">
+        <span class="collab-tag">Infrastructure Sharing</span>
+        <span class="collab-tag">Joint Marketing Fund</span>
+        <span class="collab-tag">Data Partnership</span>
+        <span class="collab-tag">Co-branded Events</span>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <div class="card" style="border-left:4px solid var(--ptg-green)">
+        <div style="display:flex;gap:10px;align-items:center;margin-bottom:6px">
+          <span style="font-size:20px">🚗</span>
+          <strong style="font-size:14px;color:var(--ptg-navy)">EV Manufacturers (OEM Partners)</strong>
+        </div>
+        <p>ร่วมมือกับ BYD, NETA, MG, Tesla Thailand — Bundle Charging Package กับการซื้อรถ, ของขวัญ Max Card Plus EV 1 ปีให้ลูกค้าใหม่</p>
+      </div>
+      <div class="card" style="border-left:4px solid var(--ptg-gold)">
+        <div style="display:flex;gap:10px;align-items:center;margin-bottom:6px">
+          <span style="font-size:20px">🏦</span>
+          <strong style="font-size:14px;color:var(--ptg-navy)">Financial & Insurance Partners</strong>
+        </div>
+        <p>Paisan Capital (Loan), ธนาคารพันธมิตร (Credit Card Co-brand), ประกันภัย EV — Cross-sell ผ่าน Max Me App ให้ครบ Financial Ecosystem</p>
+      </div>
+      <div class="card" style="border-left:4px solid #8b5cf6">
+        <div style="display:flex;gap:10px;align-items:center;margin-bottom:6px">
+          <span style="font-size:20px">🏢</span>
+          <strong style="font-size:14px;color:var(--ptg-navy)">Real Estate & Location Partners</strong>
+        </div>
+        <p>ขยาย EV Charging ไปยัง Condo, Office Building, Shopping Mall — Partner กับ ศูนย์การค้าและ Property Developer เพื่อ White-label Charging Service</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="g3">
+    <div class="card" style="border-top:3px solid var(--ptg-red)">
+      <h3>🎯 Partnership Evaluation Criteria</h3>
+      <div class="divider"></div>
+      <table style="width:100%;font-size:13px;border-collapse:collapse">
+        <tr style="border-bottom:1px solid var(--border)"><td style="padding:6px 0;color:var(--muted)">Audience Overlap</td><td style="font-weight:700;text-align:right">EV Owners / Premium Commuters</td></tr>
+        <tr style="border-bottom:1px solid var(--border)"><td style="padding:6px 0;color:var(--muted)">Revenue Potential</td><td style="font-weight:700;text-align:right">Minimum 10M THB Joint Revenue</td></tr>
+        <tr style="border-bottom:1px solid var(--border)"><td style="padding:6px 0;color:var(--muted)">Brand Alignment</td><td style="font-weight:700;text-align:right">Premium / Sustainable / Tech</td></tr>
+        <tr><td style="padding:6px 0;color:var(--muted)">Execution Ease</td><td style="font-weight:700;text-align:right">Has Partnership Team + Track Record</td></tr>
+      </table>
+    </div>
+    <div class="card" style="border-top:3px solid var(--ptg-green)">
+      <h3>📋 Partnership Execution Steps</h3>
+      <div class="divider"></div>
+      <ol style="font-size:13px;color:var(--muted);padding-left:16px;line-height:2.2;font-weight:300">
+        <li>Identify & Score ตาม Criteria</li>
+        <li>Initial Proposal & Value Exchange</li>
+        <li>Joint Campaign Brief + MOA</li>
+        <li>Pilot Launch (1 สถานี / 1 ไตรมาส)</li>
+        <li>Performance Review & Scale</li>
+        <li>Annual Partnership Review</li>
+      </ol>
+    </div>
+    <div class="card" style="border-top:3px solid var(--ptg-gold)">
+      <h3>📈 Co-Marketing Campaign Types</h3>
+      <div class="divider"></div>
+      <div class="tags">
+        <span class="tag">Joint EV Bundle</span>
+        <span class="tag">Co-branded Events</span>
+        <span class="tag">Cross-app Integration</span>
+        <span class="tag">Location Campaigns</span>
+        <span class="tag">Content Co-creation</span>
+        <span class="tag">Referral Program</span>
+        <span class="tag">Corporate Package</span>
+        <span class="tag">Seasonal Promotion</span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===== KPIs ===== -->
+<section id="kpi">
+<div class="wrap">
+  <div style="margin-bottom:32px">
+    <div class="s-label">06 — KPIs & Metrics</div>
+    <div class="s-title">KPI Framework รายด้าน</div>
+    <div class="s-desc">ตัวชี้วัดแบ่งตาม Pillar และ Timeline รายไตรมาส — ติดตามผ่าน Dashboard รายสัปดาห์</div>
+  </div>
+
+  <div style="overflow-x:auto;margin-bottom:28px">
+    <table class="kpi-tbl" style="min-width:700px">
+      <thead>
+        <tr>
+          <th>KPI</th>
+          <th>Pillar</th>
+          <th>Metric</th>
+          <th>Target</th>
+          <th>Priority</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>EV Card Active Users</strong></td>
+          <td>Market Growth</td>
+          <td>Max Card Plus EV Active / Month</td>
+          <td>+20% QoQ</td>
+          <td><span class="badge b-red">Critical</span></td>
+        </tr>
+        <tr>
+          <td><strong>EV Station Utilization Rate</strong></td>
+          <td>Market Growth</td>
+          <td>Sessions per Station per Day</td>
+          <td>≥ 8 sessions/day</td>
+          <td><span class="badge b-red">Critical</span></td>
+        </tr>
+        <tr>
+          <td><strong>Revenue per EV Station</strong></td>
+          <td>Market Growth</td>
+          <td>THB / Station / Month</td>
+          <td>+15% YoY</td>
+          <td><span class="badge b-red">Critical</span></td>
+        </tr>
+        <tr>
+          <td><strong>Premium Member Active Rate</strong></td>
+          <td>CRM & Loyalty</td>
+          <td>Active (≥1 txn/30 days) / Total</td>
+          <td>≥ 65%</td>
+          <td><span class="badge b-red">Critical</span></td>
+        </tr>
+        <tr>
+          <td><strong>LTV per EV Member</strong></td>
+          <td>CRM & Loyalty</td>
+          <td>THB / Member / Year (cross-category)</td>
+          <td>+25% YoY</td>
+          <td><span class="badge b-green">High</span></td>
+        </tr>
+        <tr>
+          <td><strong>Campaign ROI</strong></td>
+          <td>Strategic</td>
+          <td>Revenue / Marketing Spend</td>
+          <td>≥ 3x ROAS</td>
+          <td><span class="badge b-green">High</span></td>
+        </tr>
+        <tr>
+          <td><strong>Cross-sell Rate</strong></td>
+          <td>CRM & Loyalty</td>
+          <td>EV Members ที่ใช้ F&B / Retail</td>
+          <td>≥ 40%</td>
+          <td><span class="badge b-green">High</span></td>
+        </tr>
+        <tr>
+          <td><strong>Churn Rate (EV Members)</strong></td>
+          <td>CRM & Loyalty</td>
+          <td>Cancelled / Total EV Members / Month</td>
+          <td>≤ 3%</td>
+          <td><span class="badge b-gold">Medium</span></td>
+        </tr>
+        <tr>
+          <td><strong>Partner Campaign Revenue</strong></td>
+          <td>Partnership</td>
+          <td>Joint Revenue from Co-branded Campaigns</td>
+          <td>10M THB / Quarter</td>
+          <td><span class="badge b-gold">Medium</span></td>
+        </tr>
+        <tr>
+          <td><strong>Team Performance Score</strong></td>
+          <td>People</td>
+          <td>Avg. KPI Achievement ของทีม</td>
+          <td>≥ 90%</td>
+          <td><span class="badge b-navy">Ops</span></td>
+        </tr>
+        <tr>
+          <td><strong>Budget Utilization & ROI</strong></td>
+          <td>Strategic</td>
+          <td>Actual vs Budget / ROI vs Target</td>
+          <td>±5% Budget Variance</td>
+          <td><span class="badge b-navy">Ops</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="g3">
+    <div class="card" style="border-top:3px solid var(--ptg-red)">
+      <h3>📅 Weekly Review</h3>
+      <div class="divider"></div>
+      <ul style="font-size:13px;color:var(--muted);padding-left:16px;line-height:2.2;font-weight:300">
+        <li>EV Charging Sessions by Station</li>
+        <li>New EV Card Activations</li>
+        <li>Campaign Spend vs Budget</li>
+        <li>Top/Bottom Performing Content</li>
+        <li>Team Task Completion</li>
+      </ul>
+    </div>
+    <div class="card" style="border-top:3px solid var(--ptg-green)">
+      <h3>📊 Monthly Report</h3>
+      <div class="divider"></div>
+      <ul style="font-size:13px;color:var(--muted);padding-left:16px;line-height:2.2;font-weight:300">
+        <li>Full KPI Scorecard vs Target</li>
+        <li>Member Active Rate & LTV</li>
+        <li>Campaign ROI per Channel</li>
+        <li>Partnership Pipeline Update</li>
+        <li>Budget Utilization Report</li>
+      </ul>
+    </div>
+    <div class="card" style="border-top:3px solid var(--ptg-gold)">
+      <h3>📈 Quarterly Strategy Review</h3>
+      <div class="divider"></div>
+      <ul style="font-size:13px;color:var(--muted);padding-left:16px;line-height:2.2;font-weight:300">
+        <li>Segment Performance Analysis</li>
+        <li>Partnership ROI Assessment</li>
+        <li>EV Market Share Update</li>
+        <li>Budget Reallocation Proposal</li>
+        <li>Next Quarter Strategy Deck</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===== ROADMAP ===== -->
+<section id="roadmap">
+<div class="wrap">
+  <div style="margin-bottom:32px">
+    <div class="s-label">07 — Execution Roadmap</div>
+    <div class="s-title">12-Month Implementation Roadmap</div>
+    <div class="s-desc">แผนปฏิบัติการรายไตรมาส ตั้งแต่วาง Foundation จนถึง Scale & Optimize</div>
+  </div>
+
+  <div class="g2" style="margin-bottom:32px">
+    <div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-qtr">Q1 — Foundation</div>
+          <h4>วาง Framework & เริ่มต้นระบบ</h4>
+          <p>Audit ข้อมูล CRM ปัจจุบัน, กำหนด Segmentation Model, ตั้ง KPI Dashboard, Onboard ทีมและกำหนด RACI, ทำ Baseline Report ของทุก EV Station</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-qtr">Q2 — Launch & Test</div>
+          <h4>เปิดตัว Campaign แรก & A/B Test</h4>
+          <p>Launch EV Card Acquisition Campaign, เริ่ม Personalized Push Notification ตาม Segment, Pilot Co-branding Campaign กับ EleX by EGAT, ทดสอบ Station Dwell Time Program ที่ PT GIGA EV</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-qtr">Q3 — Scale & Partnership</div>
+          <h4>ขยาย & เพิ่มพันธมิตร</h4>
+          <p>Scale Campaign ที่ได้ผลดีใน Q2, Onboard OEM Partners (BYD, NETA), เปิดตัว Corporate Fleet (MEC) Program, เพิ่ม EV Cross-sell Campaign กับ F&B & Retail ภายในสถานี</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-qtr">Q4 — Optimize & Plan Next Year</div>
+          <h4>วิเคราะห์ผลและวางแผนปีหน้า</h4>
+          <p>Full Year Performance Review, จัด Partner Summit ประจำปี, นำเสนอ Annual Strategy Plan ปีถัดไป, ปรับ LTV Model ตามข้อมูลจริง, วาง Budget สำหรับ EV Station Expansion ปีหน้า</p>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="font-size:16px;font-weight:800;color:var(--ptg-navy);margin-bottom:16px">🗓️ Key Campaign Calendar</h3>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div class="card" style="padding:14px 16px">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span style="font-size:20px">🎆</span>
+            <div>
+              <div style="font-size:11px;color:var(--ptg-red);font-weight:700;text-transform:uppercase;letter-spacing:1px">มกราคม</div>
+              <strong style="font-size:13.5px;color:var(--ptg-navy)">New Year EV Challenge</strong>
+              <p style="font-size:12px;color:var(--muted);font-weight:300">ลองชาร์จ EV ฟรี 30 วัน + Free Max Card Plus EV Trial</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="padding:14px 16px">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span style="font-size:20px">☀️</span>
+            <div>
+              <div style="font-size:11px;color:var(--ptg-red);font-weight:700;text-transform:uppercase;letter-spacing:1px">เมษายน–พฤษภาคม</div>
+              <strong style="font-size:13.5px;color:var(--ptg-navy)">Songkran Road Trip EV</strong>
+              <p style="font-size:12px;color:var(--muted);font-weight:300">EV Road Trip Route Map + EleX Station Navigator + Flash Discount บนเส้นทางสงกรานต์</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="padding:14px 16px">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span style="font-size:20px">🌿</span>
+            <div>
+              <div style="font-size:11px;color:var(--ptg-red);font-weight:700;text-transform:uppercase;letter-spacing:1px">มิถุนายน</div>
+              <strong style="font-size:13.5px;color:var(--ptg-navy)">Green Month — Carbon Neutral Campaign</strong>
+              <p style="font-size:12px;color:var(--muted);font-weight:300">ชาร์จ EV = ปลูกต้นไม้ 1 ต้น ร่วมกับโครงการกรมป่าไม้ + PTG Mangrove Initiative</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="padding:14px 16px">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span style="font-size:20px">🎁</span>
+            <div>
+              <div style="font-size:11px;color:var(--ptg-red);font-weight:700;text-transform:uppercase;letter-spacing:1px">พฤศจิกายน–ธันวาคม</div>
+              <strong style="font-size:13.5px;color:var(--ptg-navy)">11.11 & Year-End EV Mega Campaign</strong>
+              <p style="font-size:12px;color:var(--muted);font-weight:300">Bundle Package EV Card + Charging Credits + พันธุ์ไทย Monthly Pass ราคา Special</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===== PEOPLE ===== -->
+<section id="people">
+<div class="wrap">
+  <div style="margin-bottom:32px">
+    <div class="s-label">08 — People & Performance</div>
+    <div class="s-title">Team Structure & People Management</div>
+    <div class="s-desc">บริหารทีม EV Growth Marketing ให้ทำงานได้อย่างมีประสิทธิภาพ พร้อม Coaching แบบ Data-driven</div>
+  </div>
+
+  <div class="g2" style="margin-bottom:28px">
+    <div>
+      <h3 style="font-size:16px;font-weight:800;color:var(--ptg-navy);margin-bottom:16px">👥 Recommended Team Structure</h3>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div style="background:linear-gradient(90deg,var(--ptg-red-light),#fff);border:1px solid var(--border);border-radius:14px;padding:14px 18px;border-left:4px solid var(--ptg-red)">
+          <strong style="font-size:14px;color:var(--ptg-navy)">Marketing & CRM Manager (คุณ)</strong>
+          <p style="font-size:12px;color:var(--muted);margin-top:2px;font-weight:300">Reports to: Head of Marketing · กำกับดูแล EV Growth Division ทั้งหมด</p>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <div style="background:#fff;border:1px solid var(--border);border-radius:14px;padding:14px">
+            <div style="font-size:12px;font-weight:700;color:var(--ptg-navy);margin-bottom:4px">📊 CRM & Data Team</div>
+            <p style="font-size:11.5px;color:var(--muted);font-weight:300">CRM Analyst + Data Analyst — ดูแล Segmentation, Personalized Campaign, Dashboard</p>
+          </div>
+          <div style="background:#fff;border:1px solid var(--border);border-radius:14px;padding:14px">
+            <div style="font-size:12px;font-weight:700;color:var(--ptg-navy);margin-bottom:4px">🚀 Performance Marketing Team</div>
+            <p style="font-size:11.5px;color:var(--muted);font-weight:300">Digital Marketer + Content Specialist — ดูแล Paid Media, SEO, Social, Campaign</p>
+          </div>
+          <div style="background:#fff;border:1px solid var(--border);border-radius:14px;padding:14px">
+            <div style="font-size:12px;font-weight:700;color:var(--ptg-navy);margin-bottom:4px">🤝 Partnership Team</div>
+            <p style="font-size:11.5px;color:var(--muted);font-weight:300">Partnership Executive — ดูแล OEM, EleX, Corporate Partners, Co-marketing</p>
+          </div>
+          <div style="background:#fff;border:1px solid var(--border);border-radius:14px;padding:14px">
+            <div style="font-size:12px;font-weight:700;color:var(--ptg-navy);margin-bottom:4px">📦 Campaign & Event Team</div>
+            <p style="font-size:11.5px;color:var(--muted);font-weight:300">Campaign Manager — ดูแล Offline Event, Station Activation, Roadshow</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="font-size:16px;font-weight:800;color:var(--ptg-navy);margin-bottom:16px">🎯 People Management Framework</h3>
+      <div class="how-list">
+        <div class="how-step">
+          <div class="step-line"></div>
+          <div class="step-num" style="background:linear-gradient(135deg,var(--ptg-navy),var(--ptg-navy-mid))">1</div>
+          <div class="step-body">
+            <h4>Set Individual KPIs & OKRs</h4>
+            <p>กำหนด KPI ส่วนตัวเชื่อมกับ Division KPI, ตั้ง OKRs รายไตรมาส, ทำให้ทุกคนเห็นว่างานตัวเองส่งผลต่อ Revenue Growth อย่างไร</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-line"></div>
+          <div class="step-num" style="background:linear-gradient(135deg,var(--ptg-navy),var(--ptg-navy-mid))">2</div>
+          <div class="step-body">
+            <h4>Weekly 1:1 Coaching</h4>
+            <p>พูดคุย Progress, Blocker, Career Growth รายสัปดาห์ ใช้ GROW Model (Goal-Reality-Options-Will) เป็น Framework ใน Coaching Session</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-line"></div>
+          <div class="step-num" style="background:linear-gradient(135deg,var(--ptg-navy),var(--ptg-navy-mid))">3</div>
+          <div class="step-body">
+            <h4>Monthly Performance Review</h4>
+            <p>Review KPI Achievement รายบุคคล, ให้ Feedback แบบ Specific + Actionable, ปรับ Resource หรือ Priority ตามความจำเป็น</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-num" style="background:linear-gradient(135deg,var(--ptg-navy),var(--ptg-navy-mid))">4</div>
+          <div class="step-body">
+            <h4>Quarterly IDP (Individual Development Plan)</h4>
+            <p>วาง Learning Path รายบุคคล, ส่งอบรม Digital Marketing / Data Analytics / EV Industry Knowledge, เชื่อม Career Path กับการเติบโตของ PTG</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Factors Banner -->
+  <div class="success-banner">
+    <h3 style="font-size:22px;font-weight:800;text-align:center">🏆 Key Success Factors</h3>
+    <div class="success-grid">
+      <div class="success-item">
+        <div class="si">⚡</div>
+        <h5>EV-First Mindset</h5>
+        <p>ทุก Initiative ต้องเชื่อมกับ EV Ecosystem — ชาร์จรถเป็น Entry Point สู่ Max World ทั้งหมด</p>
+      </div>
+      <div class="success-item">
+        <div class="si">📊</div>
+        <h5>Data Over Intuition</h5>
+        <p>ทุกการตัดสินใจต้องมี Data รองรับ — ใช้ First-Party Data 25M Members เป็นจุดแข็งที่คู่แข่งไม่มี</p>
+      </div>
+      <div class="success-item">
+        <div class="si">🔗</div>
+        <h5>Ecosystem Integration</h5>
+        <p>EV + F&B + Retail + Finance ต้องทำงานร่วมกัน — Cross-sell คือ Revenue จริง ไม่ใช่แค่ Bonus</p>
+      </div>
+      <div class="success-item">
+        <div class="si">🚀</div>
+        <h5>Speed to Market</h5>
+        <p>ตลาด EV เติบโตเร็ว — ต้อง Launch Fast, Learn Faster, Scale What Works ไม่รอให้ Perfect</p>
+      </div>
+      <div class="success-item">
+        <div class="si">🌿</div>
+        <h5>Sustainability Narrative</h5>
+        <p>Carbon Neutral 2030 เป็น Brand Story ที่ทรงพลัง — ใช้เป็น Differentiator ต่อทั้ง Consumer และ Partner</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<footer>
+  แผนนี้จัดทำสำหรับตำแหน่ง <strong>Marketing & CRM Manager (EV Station · Retail · F&B)</strong><br/>
+  <strong>บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน) (PTG)</strong> · ข้อมูลอ้างอิงจากรายงานสาธารณะและกลยุทธ์ 2025 ของบริษัท<br/>
+  <span style="opacity:.5;font-size:11px">Prepared May 2026 · For Internal Reference Only</span>
+</footer>
+
+<script>
+const navLinks = document.querySelectorAll('.nav a');
+navLinks.forEach(a=>{
+  a.addEventListener('click',e=>{
+    e.preventDefault();
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+    navLinks.forEach(x=>x.classList.remove('active'));
+    a.classList.add('active');
+  });
+});
+window.addEventListener('scroll',()=>{
+  let cur='';
+  document.querySelectorAll('section[id]').forEach(s=>{
+    if(window.scrollY>=s.offsetTop-100) cur=s.id;
+  });
+  navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
+});
+</script>
+</body>
+</html>
